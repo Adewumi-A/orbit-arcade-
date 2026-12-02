@@ -140,3 +140,21 @@ Developed as a practical frontend development and AWS cloud deployment project.
 **Project:** ORBIT Arcade  
 **Category:** Browser-Based Game Development  
 **Cloud Platform:** Amazon Web Services (AWS)
+
+## Screenshots
+
+### Start Screen
+![ORBIT Start Screen](start.jpg)
+
+### Gameplay
+![ORBIT Gameplay](PLAYING%20GAME.jpg)
+
+### Pause Screen
+![ORBIT Pause Screen](PAUSE%20GAME.jpg)
+
+### Game Over
+![ORBIT Game Over](GAMEROVER.jpg)
+
+### AWS S3 Deployment
+![AWS S3 Static Hosting](STATICS%20HOST%20AWS.jpg)
+
