@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ORBIT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+
+  <header class="top">
+    <h1 class="logo">ORBIT</h1>
+    <button class="btn small" id="sound-button" type="button">SOUND: ON</button>
+  </header>
+
+  <section class="hud">
+    <div><span>SCORE</span><b id="score">000000</b></div>
+    <div><span>BEST</span><b id="high-score">000000</b></div>
+    <div><span>LEVEL</span><b id="level">01</b></div>
+    <div><span>LIVES</span><b id="lives">03</b></div>
+  </section>
+
+  <section class="frame">
+    <div class="statusbar"><span>BRICK BREAKER</span><span id="status">READY</span></div>
+
+    <div class="stage">
+      <canvas id="gameCanvas" aria-label="Orbit brick breaker"></canvas>
+
+      <div class="overlay" id="start-screen">
+        <div class="box">
+          <h2>ORBIT</h2>
+          <p class="sub">Break every brick. Don't drop the ball.</p>
+          <button class="btn" id="start-button" type="button">START GAME</button>
+          <h3>HIGH SCORES</h3>
+          <ol class="board"></ol>
+          <p class="hint">ARROWS, MOUSE OR DRAG TO MOVE<br>SPACE OR TAP TO LAUNCH</p>
+        </div>
+      </div>
+
+      <div class="overlay hidden" id="pause-screen">
+        <div class="box">
+          <h2>PAUSED</h2>
+          <button class="btn" id="resume-button" type="button">RESUME</button>
+        </div>
+      </div>
+
+      <div class="overlay hidden" id="level-screen">
+        <div class="box">
+          <h2>LEVEL CLEAR</h2>
+          <p class="sub">Bricks get tougher from here.</p>
+          <button class="btn" id="next-button" type="button">NEXT LEVEL</button>
+        </div>
+      </div>
+
+      <div class="overlay hidden" id="over-screen">
+        <div class="box">
+          <h2>GAME OVER</h2>
+          <p class="sub">FINAL SCORE</p>
+          <b class="final" id="final-score">000000</b>
+          <div class="entry" id="entry">
+            <p class="sub">New high score. Enter your initials:</p>
+            <input id="initials" maxlength="3" placeholder="AAA" autocomplete="off" spellcheck="false">
+            <button class="btn small" id="save-button" type="button">SAVE</button>
+          </div>
+          <ol class="board"></ol>
+          <button class="btn" id="restart-button" type="button">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn small" id="pause-button" type="button" disabled>PAUSE</button>
+      <button class="btn small" id="restart-control" type="button" disabled>RESTART</button>
+      <span class="hint push">SPACE: LAUNCH / PAUSE</span>
+    </div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
